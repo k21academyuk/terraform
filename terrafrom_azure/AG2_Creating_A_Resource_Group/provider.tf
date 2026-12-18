@@ -7,5 +7,5 @@ terraform {
  }
 }
 provider "azurerm" {
- # Configuration options
+ # while doing this in 2026 I needed a resources{} block here. An empty one was fine...
 }
